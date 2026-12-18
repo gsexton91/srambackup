@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.29424.173
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SRAMBackup", "SRAMBackup.csproj", "{BB949121-FD53-43D9-B742-D20925F9AC39}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BB949121-FD53-43D9-B742-D20925F9AC39}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB949121-FD53-43D9-B742-D20925F9AC39}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB949121-FD53-43D9-B742-D20925F9AC39}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB949121-FD53-43D9-B742-D20925F9AC39}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DC290507-AE49-48DF-B7C4-4B81DEF2CF8E}
+	EndGlobalSection
+EndGlobal
